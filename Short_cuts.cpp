@@ -16,11 +16,11 @@ int main(){
         cin>>i;
         switch(i){
         case 1:{
-            system("google-chrome");
+            system("start chrome");
             break;
         }
         case 2:{
-            system("firefox");
+            system("start firefox");
             break;
         }
         case 3:{
